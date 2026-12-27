@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Aparna S. 👋
 
-<!--
-**aparna-data/aparna-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | BCA Graduate
 
-Here are some ideas to get you started:
+I'm passionate about Data Analytics and enjoy transforming raw data into meaningful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- SQL & MySQL
+- Python
+- Excel
+- Power BI
+- Pandas & NumPy
+- Matplotlib & Seaborn
+- Exploratory Data Analysis (EDA)
+
+### Featured Projects
+- Airline Performance Analysis Dashboard – Power BI
+- Stock Market Analysis – Python
+- Student Career Success – MySQL
+
+### Career Goal
+Seeking an entry-level Data Analyst opportunity where I can apply my analytical skills and continue learning.
+
